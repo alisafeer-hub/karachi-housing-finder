@@ -15,10 +15,7 @@ __pycache__/
 build/
 dist/
 
-# Generated databases & local logs
-*.db
-*.sqlite
-*.sqlite3
+# Local logs
 *.log
 
 # OS & editor files
